@@ -72,10 +72,10 @@
 
 ## 开发环境要求：
 
-操作系统：Windows 10
-开发工具：Visual Studio 2017+
-SDK：安装.NET Core SKD 2.2 及以上
-数据库：SQLServer2008 R2及以上
+操作系统：Windows 10  
+开发工具：Visual Studio 2017+  
+SDK：安装.NET Core SKD 2.2 及以上  
+数据库：SQLServer2008 R2及以上  
 
 ## 基础数据库构建：
 - 数据库创建
